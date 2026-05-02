@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* full page styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+}
+
+/* center app */
+.container {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* main card */
+.todo-box {
+  width: 450px;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* heading */
+.todo-box h1 {
+  text-align: center;
+
+  margin-bottom: 20px;
+
+  color: #333;
+}
+
+/* input + button section */
+.input-section {
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+}
+
+/* input field */
+.input-section input {
+  flex: 1;
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 6px;
+
+  font-size: 16px;
+}
+
+/* add button */
+.input-section button {
+  padding: 10px 16px;
+
+  border: none;
+
+  background: #007bff;
+
+  color: white;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* hover effect */
+.input-section button:hover {
+  background: #0056b3;
+}
+
+/* remove default list styles */
+ul {
+  list-style: none;
+}
+
+/* each task item */
+.task-item {
+  background: #f9f9f9;
+
+  padding: 12px;
+
+  border-radius: 8px;
+
+  margin-bottom: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* delete button */
+.delete-btn {
+  background: crimson;
+
+  color: white;
+
+  border: none;
+
+  padding: 6px 10px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+/* delete button hover */
+.delete-btn:hover {
+  opacity: 0.8;
+}
